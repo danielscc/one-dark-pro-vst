@@ -1,0 +1,21 @@
+{
+  "name": "one-dark-pro-vst",
+  "displayName": "One Dark Pro VST",
+  "description": "One Dark Pro with Visual Studio tokens",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "One Dark Pro VST",
+        "uiTheme": "vs-dark",
+        "path": "./themes/One Dark Pro VST-color-theme.json"
+      }
+    ]
+  }
+}
